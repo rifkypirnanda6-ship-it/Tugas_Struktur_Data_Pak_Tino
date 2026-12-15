@@ -1,4 +1,4 @@
-# Tugas Praktikum STI104 Struktur Data
+# Tugas_Struktur_Data_Pak_Tino
 
 Repositori kelompok untuk tugas praktikum **STI104 Struktur Data: Kompleksitas, Tumpukan, Pencarian, dan Pengurutan** (Dosen: Bapak Agustinohalim).
 
