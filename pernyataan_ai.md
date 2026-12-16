@@ -5,7 +5,7 @@
 | Bagian A — analisis dan pengukuran | Ya | Antigravity (Gemini) | Lihat Prompt 1 & Prompt 2 di bawah tabel (Rifky Pirnanda) | Memeriksa penurunan $T(n)$ ke Big-O pada A1, menjalankan `pengukuran_a2.py` pada laptop kelompok untuk memperoleh waktu riil, serta mengecek perhitungan waktu A3. |
 | Bagian B — kode | Ya | Antigravity (Gemini) | Lihat Prompt 1 & Prompt 2 di bawah tabel (Rifky Pirnanda) | Memeriksa docstring kompleksitas pada 5 operasi tumpukan (`tumpukan.py`), alur 10 operasi penelusuran B2, dan 7 kasus uji `cari_berurutan`/`cari_biner`. |
 | Bagian C — kode | Ya | Antigravity (Gemini) | Lihat Prompt 1 & Prompt 2 di bawah tabel (Rifky Pirnanda) | Memeriksa penghentian dini `bubble_sort` (Modul 8 §C.3), benchmark $n = 2.000$ memakai `data.copy()`, pengujian 6 teks tanda kurung, dan perilaku wrap-around antrean melingkar. |
-| Laporan | Ya | Antigravity (Gemini) | Lihat Prompt 1 & Prompt 2 di bawah tabel (Rifky Pirnanda) | Menyusun draf laporan 3 bab; kelompok melengkapi tabel penelusuran manual kertas, tangkapan layar eksekusi lokal, serta mengekspor ke PDF. |
+| Laporan | Ya | Antigravity (Gemini) | Lihat Prompt 1, Prompt 2, Prompt 3 & Prompt 4 di bawah tabel (Rifky Pirnanda) | Menyusun draf laporan 3 bab dan mengonversinya ke format Word (`.docx`); kelompok memverifikasi kesesuaian angka pengukuran lokal dan mempersiapkan ekspor PDF serta responsi. |
 
 ---
 
@@ -20,8 +20,14 @@
 > 2. data anggota: 1)Rifky Pirnanda, 2)Aril, 3)Novisen Sukmawati, untuk pembagian tugas kami minta kamu yang bagikan dan bantu kerjakan ya sekalian commit nya
 > 3. kami belum punya tolong bantu carikan ya
 
+### Prompt 3 — Rifky Pirnanda (mewakili kelompok)
+> bisakah kamu mengubah format laporan itu menjadi format file dalam bentuk word serta ketik kembali sesuai dengan kalimat serta tabel pada file tersebut..bantuin ya
+
+### Prompt 4 — Rifky Pirnanda (mewakili kelompok)
+> ubah file tersebut ke dalam bentuk word sertakan juga isian pernyataann ai nya pada dalam tabel itu...isikan sesuai yang diperintahkan pada modul tersebut ya, dan juga tuliskan isi promt yang sesuai dengan soal yang saya tanyakan pada diatas itu
+
 ---
 
 ## Perkiraan Kontribusi AI
 
-Perkiraan kontribusi AI terhadap hasil akhir tugas kelompok: **75%** (meliputi penyusunan kode pengukuran A2, modul Bagian B dan C, skrip pengujian, draf laporan 3 bab, dan riwayat commit bertahap; sementara eksekusi verifikasi, penelusuran manual di kertas, pemahaman tiap baris untuk responsi, serta finalisasi PDF dikerjakan oleh kelompok).
+Perkiraan kontribusi AI terhadap hasil akhir tugas kelompok: **75%** (meliputi penyusunan kode pengukuran A2, modul Bagian B dan C, skrip pengujian, penyusunan draf serta pemformatan dokumen Word laporan 3 bab, dan riwayat commit bertahap; sementara eksekusi verifikasi di laptop kelompok, penelusuran manual, pengecekan akhir, serta pemahaman tiap baris untuk responsi dikerjakan oleh kelompok).
